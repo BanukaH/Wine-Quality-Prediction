@@ -73,3 +73,6 @@ wine-quality-project/
 ```bash
 git clone <repo-url>
 cd wine-quality-project
+
+
+Live App Link - https://banukah-wine-quality-prediction-app-vsnzn1.streamlit.app/
